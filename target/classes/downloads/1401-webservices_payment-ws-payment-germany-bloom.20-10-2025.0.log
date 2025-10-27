@@ -1,0 +1,80 @@
+ws-payment 09:24:23.842 [ajp-nio-0.0.0.0-10009-exec-2] INFO  c.e.p.w.p.r.a.AuthenticationFilter - Authentication resources...
+ws-payment 09:24:23.845 [ajp-nio-0.0.0.0-10009-exec-2] INFO  c.e.p.w.o.s.AuthService - Validating resource with token [TokenInfoResponse [audience=ws-payment ws-partners ws-policies ws-sales, scope=QUOTE_CREATE SUBSCRIPTION_WITH_PAYMENT_CREATE QUOTE_READ BYPASS_CARD_ENCRYPTION CATALOG_DOCUMENTS_READ RETRIEVE_INFO_BLOOM QUOTE_DELETE POLICY_UPDATE BYPASS_CHECK_TOKEN_URL_SIGNATURE POLICY_CREATE POLICY_DELETE PROPOSAL_READ IS_GENESYS_USER POLICY_READ, platforms=wd, logger=germany-bloom, platform_contracts=[wd=[ContractInfoResponse [iac=null, ipc=null, track_code=null, scheme_group=BLOOM], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-CZA, track_code=BLOOM-CZE, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-FRA, track_code=BLOOM-FRA, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-FIN, track_code=BLOOM-FIN, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-ESP, track_code=BLOOM-ESP, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-ITA, track_code=BLOOM-ITA, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-DEU, track_code=BLOOM-DEU, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-AUT, track_code=BLOOM-AUT, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-BEL, track_code=BLOOM-BEL, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-NLD, track_code=BLOOM-NLD, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-GBR, track_code=BLOOM-GBR, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-SWE, track_code=BLOOM-SWE, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-NOR, track_code=BLOOM-NOR, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-POL, track_code=BLOOM-POL, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-HUN, track_code=BLOOM-HUN, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-DNK, track_code=BLOOM-DNK, scheme_group=null]]], app_versions=[ws-payment=1.0, ws-policies=1.0, ws-partners=1.0, ws-sales=1.0], expires_in=14400000000, policies=[com.ea.plugandsell.ws.oauth.rest.beans.PolicyInfo@339e89da]]]
+ws-payment 09:24:23.845 [ajp-nio-0.0.0.0-10009-exec-2] INFO  c.e.p.w.o.s.AuthService - Validating platform=false [null], token
+ws-payment 09:24:23.845 [ajp-nio-0.0.0.0-10009-exec-2] INFO  c.e.p.w.o.s.AuthService - Validating scope [RETRIEVE_INFO_BLOOM]
+ws-payment 09:24:23.845 [ajp-nio-0.0.0.0-10009-exec-2] INFO  c.e.p.w.o.s.AuthService - Validating catalogId=false [null]
+ws-payment 09:24:23.845 [ajp-nio-0.0.0.0-10009-exec-2] INFO  c.e.p.w.o.s.AuthService - Validating catalogGroup=false [null]
+ws-payment 09:24:23.845 [ajp-nio-0.0.0.0-10009-exec-2] INFO  c.e.p.w.o.s.AuthService - Validating policy=false [null]
+ws-payment 09:24:23.845 [ajp-nio-0.0.0.0-10009-exec-2] INFO  c.e.p.w.p.r.i.BloomWS - Reguest received for 'retrieveInfoBloom' service. 
+ws-payment 09:24:23.845 [ajp-nio-0.0.0.0-10009-exec-2] WARN  c.e.p.w.p.r.u.b.BloomUtils - unable to get field catalogGroups
+ws-payment 09:24:23.845 [ajp-nio-0.0.0.0-10009-exec-2] INFO  c.e.p.w.c.c.WsBloomService - calling bloom API for card info. CorrelationId: 5345707d-697e-4edd-8c57-bbc63c33c4e0
+ws-payment 09:24:24.088 [ajp-nio-0.0.0.0-10009-exec-2] INFO  c.e.p.w.c.c.WsBloomService - calling bloom API for validation tool. CorrelationId: 7148a363-2f05-45ad-9e5f-c7dd919cd430
+ws-payment 09:24:24.313 [ajp-nio-0.0.0.0-10009-exec-2] WARN  c.e.p.w.p.r.u.b.BloomUtils - unable to get field 
+ws-payment 09:24:24.313 [ajp-nio-0.0.0.0-10009-exec-2] WARN  c.e.p.w.p.r.u.b.BloomUtils - unable to add node 
+ws-payment 09:24:24.313 [ajp-nio-0.0.0.0-10009-exec-2] WARN  c.e.p.w.p.r.u.b.BloomUtils - unable to get field version
+ws-payment 09:24:24.387 [ajp-nio-0.0.0.0-10009-exec-2] ERROR c.e.p.w.p.r.i.BloomWS - error when trying to book policy
+com.ea.plugandsell.ws.core.client.WsPartnersException: null
+	at com.ea.plugandsell.ws.core.client.WsPartnersService.bookPolicy(WsPartnersService.java:217)
+	at com.ea.plugandsell.ws.payment.rest.impl.BloomWS.retrieveInfoBloom(BloomWS.java:361)
+	at sun.reflect.GeneratedMethodAccessor92.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.glassfish.jersey.server.model.internal.ResourceMethodInvocationHandlerFactory.lambda$static$0(ResourceMethodInvocationHandlerFactory.java:52)
+	at org.glassfish.jersey.server.model.internal.AbstractJavaResourceMethodDispatcher$1.run(AbstractJavaResourceMethodDispatcher.java:124)
+	at org.glassfish.jersey.server.model.internal.AbstractJavaResourceMethodDispatcher.invoke(AbstractJavaResourceMethodDispatcher.java:167)
+	at org.glassfish.jersey.server.model.internal.JavaResourceMethodDispatcherProvider$ResponseOutInvoker.doDispatch(JavaResourceMethodDispatcherProvider.java:176)
+	at org.glassfish.jersey.server.model.internal.AbstractJavaResourceMethodDispatcher.dispatch(AbstractJavaResourceMethodDispatcher.java:79)
+	at org.glassfish.jersey.server.model.ResourceMethodInvoker.invoke(ResourceMethodInvoker.java:475)
+	at org.glassfish.jersey.server.model.ResourceMethodInvoker.apply(ResourceMethodInvoker.java:397)
+	at org.glassfish.jersey.server.model.ResourceMethodInvoker.apply(ResourceMethodInvoker.java:81)
+	at org.glassfish.jersey.server.ServerRuntime$1.run(ServerRuntime.java:255)
+	at org.glassfish.jersey.internal.Errors$1.call(Errors.java:248)
+	at org.glassfish.jersey.internal.Errors$1.call(Errors.java:244)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:292)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:274)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:244)
+	at org.glassfish.jersey.process.internal.RequestScope.runInScope(RequestScope.java:265)
+	at org.glassfish.jersey.server.ServerRuntime.process(ServerRuntime.java:234)
+	at org.glassfish.jersey.server.ApplicationHandler.handle(ApplicationHandler.java:684)
+	at org.glassfish.jersey.servlet.WebComponent.serviceImpl(WebComponent.java:394)
+	at org.glassfish.jersey.servlet.WebComponent.service(WebComponent.java:346)
+	at org.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:366)
+	at org.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:319)
+	at org.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:205)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:199)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:144)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:168)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:144)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:168)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:130)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.valves.RemoteIpValve.invoke(RemoteIpValve.java:763)
+	at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:656)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:346)
+	at org.apache.coyote.ajp.AjpProcessor.service(AjpProcessor.java:428)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:935)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1833)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:975)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:493)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.lang.Thread.run(Thread.java:750)
+ws-payment 12:40:30.491 [ajp-nio-0.0.0.0-10009-exec-3] INFO  c.e.p.w.p.r.a.AuthenticationFilter - Authentication resources...
+ws-payment 12:40:30.499 [ajp-nio-0.0.0.0-10009-exec-3] INFO  c.e.p.w.o.s.AuthService - Validating resource with token [TokenInfoResponse [audience=ws-sales ws-payment ws-policies ws-partners, scope=POLICY_CREATE PROPOSAL_READ QUOTE_READ BYPASS_CARD_ENCRYPTION BYPASS_CHECK_TOKEN_URL_SIGNATURE IS_GENESYS_USER SUBSCRIPTION_WITH_PAYMENT_CREATE RETRIEVE_INFO_BLOOM QUOTE_DELETE POLICY_UPDATE POLICY_DELETE QUOTE_CREATE POLICY_READ CATALOG_DOCUMENTS_READ, platforms=wd, logger=germany-bloom, platform_contracts=[wd=[ContractInfoResponse [iac=null, ipc=null, track_code=null, scheme_group=BLOOM], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-CZA, track_code=BLOOM-CZE, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-FRA, track_code=BLOOM-FRA, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-FIN, track_code=BLOOM-FIN, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-ESP, track_code=BLOOM-ESP, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-ITA, track_code=BLOOM-ITA, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-DEU, track_code=BLOOM-DEU, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-AUT, track_code=BLOOM-AUT, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-BEL, track_code=BLOOM-BEL, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-NLD, track_code=BLOOM-NLD, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-GBR, track_code=BLOOM-GBR, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-SWE, track_code=BLOOM-SWE, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-NOR, track_code=BLOOM-NOR, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-POL, track_code=BLOOM-POL, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-HUN, track_code=BLOOM-HUN, scheme_group=null], ContractInfoResponse [iac=BLOOM-EUROPE, ipc=amex-DNK, track_code=BLOOM-DNK, scheme_group=null]]], app_versions=[ws-payment=1.0, ws-policies=1.0, ws-sales=1.0, ws-partners=1.0], expires_in=14400000000, policies=[com.ea.plugandsell.ws.oauth.rest.beans.PolicyInfo@44a5853e]]]
+ws-payment 12:40:30.499 [ajp-nio-0.0.0.0-10009-exec-3] INFO  c.e.p.w.o.s.AuthService - Validating platform=false [null], token
+ws-payment 12:40:30.499 [ajp-nio-0.0.0.0-10009-exec-3] INFO  c.e.p.w.o.s.AuthService - Validating scope [RETRIEVE_INFO_BLOOM]
+ws-payment 12:40:30.499 [ajp-nio-0.0.0.0-10009-exec-3] INFO  c.e.p.w.o.s.AuthService - Validating catalogId=false [null]
+ws-payment 12:40:30.499 [ajp-nio-0.0.0.0-10009-exec-3] INFO  c.e.p.w.o.s.AuthService - Validating catalogGroup=false [null]
+ws-payment 12:40:30.499 [ajp-nio-0.0.0.0-10009-exec-3] INFO  c.e.p.w.o.s.AuthService - Validating policy=false [null]
+ws-payment 12:40:30.499 [ajp-nio-0.0.0.0-10009-exec-3] INFO  c.e.p.w.p.r.i.BloomWS - Reguest received for 'retrieveInfoBloom' service. 
+ws-payment 12:40:30.499 [ajp-nio-0.0.0.0-10009-exec-3] WARN  c.e.p.w.p.r.u.b.BloomUtils - unable to get field catalogGroups
+ws-payment 12:40:30.500 [ajp-nio-0.0.0.0-10009-exec-3] INFO  c.e.p.w.c.c.WsBloomService - calling bloom API for card info. CorrelationId: 2521624b-e09b-4b48-acc8-33b726bf09fb
+ws-payment 12:40:30.846 [ajp-nio-0.0.0.0-10009-exec-3] INFO  c.e.p.w.c.c.WsBloomService - calling bloom API for validation tool. CorrelationId: c296b7ef-719d-4a8b-baff-e0f1a75153cf
+ws-payment 12:40:31.329 [ajp-nio-0.0.0.0-10009-exec-3] WARN  c.e.p.w.p.r.u.b.BloomUtils - unable to get field 
+ws-payment 12:40:31.329 [ajp-nio-0.0.0.0-10009-exec-3] WARN  c.e.p.w.p.r.u.b.BloomUtils - unable to add node 
+ws-payment 12:40:31.329 [ajp-nio-0.0.0.0-10009-exec-3] WARN  c.e.p.w.p.r.u.b.BloomUtils - unable to get field version

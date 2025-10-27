@@ -1,0 +1,117 @@
+1401 amadeus==>03:24:12.755 [ajp-nio-0.0.0.0-8009-exec-5] |Exception in LogInputMessageInterceptor
+1401 amadeus==>java.lang.StringIndexOutOfBoundsException: String index out of range: -1
+1401 amadeus==>03:24:27.145 [ajp-nio-0.0.0.0-8009-exec-4] |Exception in LogInputMessageInterceptor
+1401 amadeus==>03:26:11.282 [ajp-nio-0.0.0.0-8009-exec-5] |Exception in LogInputMessageInterceptor
+1401 amadeus==>03:36:30.648 [ajp-nio-0.0.0.0-8009-exec-9] |Exception in LogInputMessageInterceptor
+1401 amadeus==>03:36:48.278 [ajp-nio-0.0.0.0-8009-exec-6] |Exception in LogInputMessageInterceptor
+1401 amadeus==>03:52:46.075 [ajp-nio-0.0.0.0-8009-exec-6] |Exception in LogInputMessageInterceptor
+1401 amadeus==>04:05:30.662 [ajp-nio-0.0.0.0-8009-exec-9] |Exception in LogInputMessageInterceptor
+1401 webservices_payment==>ws-payment 14:00:13.580 [ajp-nio-0.0.0.0-10009-exec-3] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+1401 webservices_payment==>com.ea.plugandsell.ws.core.client.WsPartnersException: null
+1401 webservices_payment==>ws-payment 01:28:46.357 [ajp-nio-0.0.0.0-10009-exec-3] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+1401 webservices_payment==>java.lang.NullPointerException: null
+1401 webservices_payment==>ws-payment 07:07:05.016 [ajp-nio-0.0.0.0-10009-exec-2] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+1401 webservices_payment==>ws-payment 08:00:03.578 [ajp-nio-0.0.0.0-10009-exec-8] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+1401 webservices_payment==>ws-payment 09:45:06.543 [ajp-nio-0.0.0.0-10009-exec-1] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+1401 webservices_payment==>ws-payment 11:24:19.822 [ajp-nio-0.0.0.0-10009-exec-10] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+1401 webservices_payment==>ws-payment 13:57:26.798 [ajp-nio-0.0.0.0-10009-exec-8] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+1401 webservices_payment==>ws-payment 14:15:35.945 [ajp-nio-0.0.0.0-10009-exec-1] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+1401 webservices_payment==>ws-payment 15:11:04.318 [ajp-nio-0.0.0.0-10009-exec-1] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+1401 webservices_payment==>ws-payment 15:11:06.699 [ajp-nio-0.0.0.0-10009-exec-10] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+1401 webservices_payment==>ws-payment 09:47:32.365 [ajp-nio-0.0.0.0-10009-exec-2] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+1401 webservices_payment==>ws-payment 12:39:28.332 [ajp-nio-0.0.0.0-10009-exec-10] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+1401 webservices_payment==>ws-payment 12:45:28.970 [ajp-nio-0.0.0.0-10009-exec-7] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+1401 webservices_payment==>ws-payment 12:46:07.651 [ajp-nio-0.0.0.0-10009-exec-7] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+1401 webservices_payment==>ws-payment 12:57:41.086 [ajp-nio-0.0.0.0-10009-exec-4] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+1401 webservices_payment==>ws-payment 13:00:27.850 [ajp-nio-0.0.0.0-10009-exec-7] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+1401 webservices_payment==>ws-payment 15:10:12.287 [ajp-nio-0.0.0.0-10009-exec-9] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+1401 webservices_payment==>ws-payment 17:28:47.395 [ajp-nio-0.0.0.0-10009-exec-10] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+2401 amadeus==>03:24:13.672 [ajp-nio-0.0.0.0-8009-exec-8] |Exception in LogInputMessageInterceptor
+2401 amadeus==>java.lang.StringIndexOutOfBoundsException: String index out of range: -1
+2401 amadeus==>03:26:17.435 [ajp-nio-0.0.0.0-8009-exec-1] |Exception in LogInputMessageInterceptor
+2401 amadeus==>03:36:30.686 [ajp-nio-0.0.0.0-8009-exec-9] |Exception in LogInputMessageInterceptor
+2401 amadeus==>03:36:54.542 [ajp-nio-0.0.0.0-8009-exec-5] |Exception in LogInputMessageInterceptor
+2401 amadeus==>03:38:46.860 [ajp-nio-0.0.0.0-8009-exec-5] |Exception in LogInputMessageInterceptor
+2401 amadeus==>03:51:21.247 [ajp-nio-0.0.0.0-8009-exec-5] |Exception in LogInputMessageInterceptor
+2401 amadeus==>03:53:32.710 [ajp-nio-0.0.0.0-8009-exec-6] |Exception in LogInputMessageInterceptor
+2401 amadeus==>04:05:27.713 [ajp-nio-0.0.0.0-8009-exec-1] |Exception in LogInputMessageInterceptor
+2401 amadeus==>04:05:30.622 [ajp-nio-0.0.0.0-8009-exec-4] |Exception in LogInputMessageInterceptor
+2401 amadeus==>04:20:48.191 [ajp-nio-0.0.0.0-8009-exec-10] |Exception in LogInputMessageInterceptor
+2401 webservices_payment==>ws-payment 11:25:36.562 [ajp-nio-0.0.0.0-10009-exec-7] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+2401 webservices_payment==>com.ea.plugandsell.ws.core.client.WsPartnersException: null
+2401 webservices_payment==>ws-payment 11:29:27.511 [ajp-nio-0.0.0.0-10009-exec-4] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+2401 webservices_payment==>ws-payment 14:00:10.757 [ajp-nio-0.0.0.0-10009-exec-9] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+2401 webservices_payment==>ws-payment 01:28:51.994 [ajp-nio-0.0.0.0-10009-exec-8] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+2401 webservices_payment==>java.lang.NullPointerException: null
+2401 webservices_payment==>ws-payment 01:29:45.597 [ajp-nio-0.0.0.0-10009-exec-5] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+2401 webservices_payment==>ws-payment 07:06:59.406 [ajp-nio-0.0.0.0-10009-exec-8] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+2401 webservices_payment==>ws-payment 08:00:09.999 [ajp-nio-0.0.0.0-10009-exec-9] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+2401 webservices_payment==>ws-payment 13:56:38.711 [ajp-nio-0.0.0.0-10009-exec-7] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+2401 webservices_payment==>ws-payment 15:11:53.234 [ajp-nio-0.0.0.0-10009-exec-9] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+2401 webservices_payment==>ws-payment 10:18:25.513 [ajp-nio-0.0.0.0-10009-exec-4] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+2401 webservices_payment==>ws-payment 10:41:03.414 [ajp-nio-0.0.0.0-10009-exec-4] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+2401 webservices_payment==>ws-payment 12:57:04.012 [ajp-nio-0.0.0.0-10009-exec-8] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+2401 webservices_payment==>ws-payment 13:20:13.133 [ajp-nio-0.0.0.0-10009-exec-9] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+2401 webservices_payment==>ws-payment 15:11:13.415 [ajp-nio-0.0.0.0-10009-exec-5] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+2401 webservices_payment==>ws-payment 15:25:07.262 [ajp-nio-0.0.0.0-10009-exec-10] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+3401 amadeus==>03:24:12.718 [ajp-nio-0.0.0.0-8009-exec-4] |Exception in LogInputMessageInterceptor
+3401 amadeus==>java.lang.StringIndexOutOfBoundsException: String index out of range: -1
+3401 amadeus==>03:24:13.024 [ajp-nio-0.0.0.0-8009-exec-1] |Exception in LogInputMessageInterceptor
+3401 amadeus==>03:24:13.637 [ajp-nio-0.0.0.0-8009-exec-8] |Exception in LogInputMessageInterceptor
+3401 amadeus==>03:24:24.465 [ajp-nio-0.0.0.0-8009-exec-1] |Exception in LogInputMessageInterceptor
+3401 amadeus==>03:24:27.181 [ajp-nio-0.0.0.0-8009-exec-2] |Exception in LogInputMessageInterceptor
+3401 amadeus==>03:26:11.321 [ajp-nio-0.0.0.0-8009-exec-10] |Exception in LogInputMessageInterceptor
+3401 amadeus==>03:36:54.505 [ajp-nio-0.0.0.0-8009-exec-4] |Exception in LogInputMessageInterceptor
+3401 amadeus==>03:38:46.823 [ajp-nio-0.0.0.0-8009-exec-7] |Exception in LogInputMessageInterceptor
+3401 amadeus==>03:52:46.038 [ajp-nio-0.0.0.0-8009-exec-9] |Exception in LogInputMessageInterceptor
+3401 amadeus==>03:53:32.662 [ajp-nio-0.0.0.0-8009-exec-1] |Exception in LogInputMessageInterceptor
+3401 amadeus==>03:53:32.698 [ajp-nio-0.0.0.0-8009-exec-8] |Exception in LogInputMessageInterceptor
+3401 amadeus==>04:05:44.546 [ajp-nio-0.0.0.0-8009-exec-4] |Exception in LogInputMessageInterceptor
+3401 amadeus==>04:05:47.513 [ajp-nio-0.0.0.0-8009-exec-7] |Exception in LogInputMessageInterceptor
+3401 amadeus==>04:20:48.152 [ajp-nio-0.0.0.0-8009-exec-8] |Exception in LogInputMessageInterceptor
+3401 webservices_payment==>ws-payment 16:07:29.036 [ajp-nio-0.0.0.0-10009-exec-5] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+3401 webservices_payment==>com.ea.plugandsell.ws.core.client.WsPartnersException: null
+3401 webservices_payment==>ws-payment 16:07:51.276 [ajp-nio-0.0.0.0-10009-exec-4] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+3401 webservices_payment==>ws-payment 16:12:56.851 [ajp-nio-0.0.0.0-10009-exec-9] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+3401 webservices_payment==>ws-payment 21:26:25.217 [ajp-nio-0.0.0.0-10009-exec-7] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+3401 webservices_payment==>ws-payment 08:00:20.639 [ajp-nio-0.0.0.0-10009-exec-3] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+3401 webservices_payment==>java.lang.NullPointerException: null
+3401 webservices_payment==>ws-payment 09:45:16.272 [ajp-nio-0.0.0.0-10009-exec-3] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+3401 webservices_payment==>ws-payment 14:01:59.337 [ajp-nio-0.0.0.0-10009-exec-5] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+3401 webservices_payment==>ws-payment 15:11:51.832 [ajp-nio-0.0.0.0-10009-exec-10] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+3401 webservices_payment==>ws-payment 15:11:54.140 [ajp-nio-0.0.0.0-10009-exec-9] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+3401 webservices_payment==>ws-payment 10:16:52.142 [ajp-nio-0.0.0.0-10009-exec-7] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+3401 webservices_payment==>ws-payment 12:27:49.037 [ajp-nio-0.0.0.0-10009-exec-6] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+3401 webservices_payment==>ws-payment 13:47:49.406 [ajp-nio-0.0.0.0-10009-exec-10] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+3401 webservices_payment==>ws-payment 13:48:27.981 [ajp-nio-0.0.0.0-10009-exec-10] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+4401 amadeus==>03:24:13.062 [ajp-nio-0.0.0.0-8009-exec-8] |Exception in LogInputMessageInterceptor
+4401 amadeus==>java.lang.StringIndexOutOfBoundsException: String index out of range: -1
+4401 amadeus==>03:24:24.430 [ajp-nio-0.0.0.0-8009-exec-9] |Exception in LogInputMessageInterceptor
+4401 amadeus==>03:26:17.472 [ajp-nio-0.0.0.0-8009-exec-4] |Exception in LogInputMessageInterceptor
+4401 amadeus==>03:36:48.231 [ajp-nio-0.0.0.0-8009-exec-2] |Exception in LogInputMessageInterceptor
+4401 amadeus==>03:51:21.282 [ajp-nio-0.0.0.0-8009-exec-3] |Exception in LogInputMessageInterceptor
+4401 amadeus==>03:53:32.671 [ajp-nio-0.0.0.0-8009-exec-8] |Exception in LogInputMessageInterceptor
+4401 amadeus==>04:05:30.626 [ajp-nio-0.0.0.0-8009-exec-5] |Exception in LogInputMessageInterceptor
+4401 amadeus==>04:05:44.583 [ajp-nio-0.0.0.0-8009-exec-6] |Exception in LogInputMessageInterceptor
+4401 amadeus==>04:05:47.550 [ajp-nio-0.0.0.0-8009-exec-9] |Exception in LogInputMessageInterceptor
+4401 webservices_payment==>ws-payment 12:33:15.721 [ajp-nio-0.0.0.0-10009-exec-4] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+4401 webservices_payment==>com.ea.plugandsell.ws.core.client.WsPartnersException: null
+4401 webservices_payment==>ws-payment 14:00:12.211 [ajp-nio-0.0.0.0-10009-exec-4] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+4401 webservices_payment==>ws-payment 16:08:23.609 [ajp-nio-0.0.0.0-10009-exec-6] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+4401 webservices_payment==>ws-payment 16:08:30.984 [ajp-nio-0.0.0.0-10009-exec-6] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+4401 webservices_payment==>ws-payment 16:09:04.083 [ajp-nio-0.0.0.0-10009-exec-10] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+4401 webservices_payment==>ws-payment 16:11:22.321 [ajp-nio-0.0.0.0-10009-exec-7] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+4401 webservices_payment==>ws-payment 09:45:29.389 [ajp-nio-0.0.0.0-10009-exec-6] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+4401 webservices_payment==>java.lang.NullPointerException: null
+4401 webservices_payment==>ws-payment 13:56:34.088 [ajp-nio-0.0.0.0-10009-exec-4] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+4401 webservices_payment==>ws-payment 13:59:39.861 [ajp-nio-0.0.0.0-10009-exec-4] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+4401 webservices_payment==>ws-payment 15:10:52.308 [ajp-nio-0.0.0.0-10009-exec-5] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+4401 webservices_payment==>ws-payment 15:10:57.105 [ajp-nio-0.0.0.0-10009-exec-2] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+4401 webservices_payment==>ws-payment 15:10:58.559 [ajp-nio-0.0.0.0-10009-exec-5] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+4401 webservices_payment==>ws-payment 15:11:05.380 [ajp-nio-0.0.0.0-10009-exec-3] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+4401 webservices_payment==>ws-payment 15:11:09.284 [ajp-nio-0.0.0.0-10009-exec-5] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+4401 webservices_payment==>ws-payment 11:08:02.745 [ajp-nio-0.0.0.0-10009-exec-8] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+4401 webservices_payment==>ws-payment 12:40:09.688 [ajp-nio-0.0.0.0-10009-exec-9] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+4401 webservices_payment==>ws-payment 12:59:51.499 [ajp-nio-0.0.0.0-10009-exec-1] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+4401 webservices_payment==>ws-payment 16:31:52.050 [ajp-nio-0.0.0.0-10009-exec-1] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
+4401 webservices_payment==>ws-payment 16:32:35.162 [ajp-nio-0.0.0.0-10009-exec-3] ERROR c.e.p.w.p.r.GenericExceptionMapper - Problem occured while executing service. Error message: null
